@@ -1,0 +1,26 @@
+﻿  clsQueueLine.cpp
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(140,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(234,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(262,42): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(429,33): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(500,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(527,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsString.h(532,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\QueueLineManagementSystem\clsQueueLine.h(106,23): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsQueueLine.cpp')
+  
+  QueueLineManagementSystem.vcxproj -> F:\Projects On GitHub\Queue Line Management System\QueueLineManagementSystem\x64\Debug\QueueLineManagementSystem.exe
